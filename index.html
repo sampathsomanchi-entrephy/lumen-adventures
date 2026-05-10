@@ -49,24 +49,29 @@
         }
         .coming-soon-banner {
             position: fixed;
-            top: 0;
-            right: 0;
+            bottom: 16px;
+            right: 16px;
             z-index: 50;
             background: linear-gradient(135deg, #D4AF37, #B8960C);
             color: #0a0a1a;
-            padding: 8px 40px;
+            padding: 8px 20px;
             font-weight: 700;
-            font-size: 0.85rem;
+            font-size: 0.75rem;
             letter-spacing: 1px;
             transform: rotate(0deg);
             box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+            border-radius: 4px;
         }
         @media (min-width: 640px) {
             .coming-soon-banner {
+                position: fixed;
                 top: 30px;
                 right: -35px;
+                bottom: auto;
                 transform: rotate(45deg);
                 padding: 8px 50px;
+                font-size: 0.85rem;
+                border-radius: 0;
             }
         }
     </style>
