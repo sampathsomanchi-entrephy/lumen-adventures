@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumen Race — Immersive Adventure Experiences</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        darkgold: '#B8960C',
+                        midnight: '#0a0a1a',
+                        charcoal: '#1a1a2e',
+                        slate: '#16213e',
+                        accent: '#e2c044'
+                    },
+                    fontFamily: {
+                        display: ['Georgia', 'serif'],
+                        body: ['system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-bg {
+            background: linear-gradient(135deg, #0a0a1a 0%, #1a1a2e 40%, #16213e 100%);
+        }
+        .gold-glow {
+            text-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(212, 175, 55, 0.15);
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .coming-soon-banner {
+            position: fixed;
+            top: 0;
+            right: 0;
+            z-index: 50;
+            background: linear-gradient(135deg, #D4AF37, #B8960C);
+            color: #0a0a1a;
+            padding: 8px 40px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            transform: rotate(0deg);
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+        }
+        @media (min-width: 640px) {
+            .coming-soon-banner {
+                top: 30px;
+                right: -35px;
+                transform: rotate(45deg);
+                padding: 8px 50px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-midnight text-white font-body overflow-x-hidden">
+
+    <!-- Coming Soon Banner -->
+    <div class="coming-soon-banner uppercase tracking-widest">Coming Soon</div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 w-full z-40 bg-midnight/90 backdrop-blur-sm border-b border-gold/10">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#" class="text-2xl font-display font-bold text-gold gold-glow tracking-wide">LUMEN</a>
+            <div class="hidden md:flex space-x-8 text-sm uppercase tracking-wider">
+                <a href="#about" class="text-gray-300 hover:text-gold transition-colors">About</a>
+                <a href="#experience" class="text-gray-300 hover:text-gold transition-colors">The Experience</a>
+                <a href="#vision" class="text-gray-300 hover:text-gold transition-colors">Vision</a>
+                <a href="#contact" class="text-gray-300 hover:text-gold transition-colors">Contact</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden text-gold text-2xl">&#9776;</button>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-charcoal border-t border-gold/10 px-6 py-4 space-y-3">
+            <a href="#about" class="block text-gray-300 hover:text-gold transition-colors text-sm uppercase tracking-wider">About</a>
+            <a href="#experience" class="block text-gray-300 hover:text-gold transition-colors text-sm uppercase tracking-wider">The Experience</a>
+            <a href="#vision" class="block text-gray-300 hover:text-gold transition-colors text-sm uppercase tracking-wider">Vision</a>
+            <a href="#contact" class="block text-gray-300 hover:text-gold transition-colors text-sm uppercase tracking-wider">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg min-h-screen flex items-center justify-center relative pt-20">
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-20 left-10 w-64 h-64 bg-gold rounded-full blur-3xl"></div>
+            <div class="absolute bottom-20 right-10 w-96 h-96 bg-gold rounded-full blur-3xl"></div>
+        </div>
+        <div class="relative z-10 text-center px-6 max-w-4xl mx-auto fade-in">
+            <p class="text-gold uppercase tracking-[0.3em] text-sm mb-6">A New Kind of Adventure</p>
+            <h1 class="text-5xl md:text-7xl font-display font-bold mb-6 leading-tight">
+                <span class="text-white">The City is Your</span><br>
+                <span class="text-gold gold-glow">Puzzle Room</span>
+            </h1>
+            <p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
+                Immersive story-driven adventures that blend the thrill of an Amazing Race with the intrigue of escape room challenges. Coming to Sydney.
+            </p>
+            <a href="#contact" class="inline-block bg-gold text-midnight px-8 py-4 rounded font-bold uppercase tracking-wider text-sm hover:bg-darkgold transition-colors shadow-lg shadow-gold/20">
+                Get Involved
+            </a>
+        </div>
+    </section>
+
+    <!-- What We Do -->
+    <section id="experience" class="py-24 px-6 bg-charcoal">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <p class="text-gold uppercase tracking-[0.2em] text-sm mb-3">The Experience</p>
+                <h2 class="text-3xl md:text-5xl font-display font-bold mb-6">Not Your Average Race</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto text-lg">
+                    We take the best of Amazing Races and fuse them with escape room mechanics, narrative storytelling, and digital puzzles to create something entirely new.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-slate border border-gold/10 rounded-lg p-8 card-hover">
+                    <div class="text-4xl mb-4">🗺️</div>
+                    <h3 class="text-xl font-bold text-gold mb-3">City-Wide Exploration</h3>
+                    <p class="text-gray-400 leading-relaxed">Navigate real streets, landmarks, and hidden corners of Sydney. Every location is a chapter in a larger story waiting to unfold.</p>
+                </div>
+                <div class="bg-slate border border-gold/10 rounded-lg p-8 card-hover">
+                    <div class="text-4xl mb-4">🧩</div>
+                    <h3 class="text-xl font-bold text-gold mb-3">Escape Room Puzzles</h3>
+                    <p class="text-gray-400 leading-relaxed">Decode ciphers, solve logic puzzles, and crack physical mechanisms — all woven into a cinematic narrative that drives you forward.</p>
+                </div>
+                <div class="bg-slate border border-gold/10 rounded-lg p-8 card-hover">
+                    <div class="text-4xl mb-4">📱</div>
+                    <h3 class="text-xl font-bold text-gold mb-3">Digital Meets Physical</h3>
+                    <p class="text-gray-400 leading-relaxed">Blending digital clues, augmented interactions, and real-world artifacts into a seamless experience that feels like stepping into a film.</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mt-8">
+                <div class="bg-slate border border-gold/10 rounded-lg p-8 card-hover">
+                    <div class="text-4xl mb-4">🎭</div>
+                    <h3 class="text-xl font-bold text-gold mb-3">Story-Driven</h3>
+                    <p class="text-gray-400 leading-relaxed">Every race is wrapped in a rich narrative. You're not just solving puzzles — you're uncovering a mystery, following a trail, and becoming part of the story.</p>
+                </div>
+                <div class="bg-slate border border-gold/10 rounded-lg p-8 card-hover">
+                    <div class="text-4xl mb-4">🤝</div>
+                    <h3 class="text-xl font-bold text-gold mb-3">Human Connection</h3>
+                    <p class="text-gray-400 leading-relaxed">Designed for real interaction. No screens between you and your team. Collaborate, debate, laugh, and discover together in the real world.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision -->
+    <section id="vision" class="py-24 px-6 bg-midnight">
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="text-gold uppercase tracking-[0.2em] text-sm mb-3">Our Vision</p>
+            <h2 class="text-3xl md:text-5xl font-display font-bold mb-8">Redefining Adventure</h2>
+            <div class="text-gray-400 text-lg leading-relaxed space-y-6 text-left md:text-center">
+                <p>
+                    Traditional Amazing Races are fun — but they often feel like a series of disconnected tasks. Traditional escape rooms are clever — but you're locked in one room.
+                </p>
+                <p>
+                    <span class="text-white font-semibold">Lumen</span> sits at the intersection. We design experiences where the entire city becomes your escape room. Where every checkpoint isn't just a task — it's a plot point. Where the puzzles aren't arbitrary — they serve the story.
+                </p>
+                <p>
+                    We believe the best experiences are the ones that make you <span class="text-gold">feel something</span>. Not just challenged, but genuinely moved. Surprised. Connected to the people beside you.
+                </p>
+                <p>
+                    That's what we're building. Cinematic, immersive, story-driven adventures designed for people who want more than a scavenger hunt.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-24 px-6 bg-charcoal">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <p class="text-gold uppercase tracking-[0.2em] text-sm mb-3">About Us</p>
+                <h2 class="text-3xl md:text-5xl font-display font-bold">The Mind Behind Lumen</h2>
+            </div>
+
+            <div class="bg-slate border border-gold/10 rounded-lg p-8 md:p-12">
+                <div class="flex flex-col md:flex-row items-start gap-8">
+                    <div class="flex-shrink-0 w-20 h-20 bg-gold/20 rounded-full flex items-center justify-center text-3xl">
+                        🎲
+                    </div>
+                    <div class="text-gray-300 leading-relaxed space-y-4">
+                        <h3 class="text-2xl font-bold text-white">Andrew Ha</h3>
+                        <p class="text-gold text-sm uppercase tracking-wider">Founder & Experience Designer</p>
+
+                        <p>
+                            By day I work in technology consulting. I solve messy problems, design systems, and generally try to make complicated things feel simple. It's satisfying work, but it's not the thing that lights me up.
+                        </p>
+                        <p>
+                            What lights me up is watching people have a great time together. I have over 100 board games in my collection — not because I'm a hoarder, but because I think there's something genuinely special about sitting around a table with people you like, trying to outsmart each other, making terrible decisions, and losing it laughing when someone's "genius strategy" falls apart on turn two.
+                        </p>
+                        <p>
+                            I also spent a few years doing CSE Revue at UNSW — basically a live comedy show where you write sketches, act, sing, and dance in front of a few hundred people. It's chaotic and exhausting and I loved every second of it. It taught me how to tell a story, how to build tension, and how to land a moment so it actually hits.
+                        </p>
+                        <p>
+                            Lumen is me trying to smash all of that together. The connection you get from board games. The narrative depth of a good escape room. The scale and energy of racing across a city. I want to build experiences that feel like you've stepped into a story — where the puzzles serve the plot and the whole thing builds to something that genuinely surprises you.
+                        </p>
+                        <p>
+                            I'm not interested in designing something that's just "fun." I want people to walk away thinking "what just happened to me" — in the best possible way.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sydney Coming Soon -->
+    <section class="py-20 px-6 bg-midnight border-t border-b border-gold/10">
+        <div class="max-w-3xl mx-auto text-center">
+            <div class="text-6xl mb-6">🌉</div>
+            <h2 class="text-3xl md:text-4xl font-display font-bold mb-4">Coming to <span class="text-gold">Sydney</span> Very Soon</h2>
+            <p class="text-gray-400 text-lg mb-2">
+                Our first experience is being crafted for Sydney CBD and surrounds. Limited spots. Invitation-first.
+            </p>
+            <p class="text-gray-500 text-sm">Stay tuned for launch details.</p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-24 px-6 bg-charcoal">
+        <div class="max-w-2xl mx-auto text-center">
+            <p class="text-gold uppercase tracking-[0.2em] text-sm mb-3">Get In Touch</p>
+            <h2 class="text-3xl md:text-5xl font-display font-bold mb-6">Book or Collaborate</h2>
+            <p class="text-gray-400 text-lg mb-10">
+                Whether you want to experience our first Sydney adventure, partner with us, or just say hello — reach out to Andrew directly.
+            </p>
+
+            <div class="bg-slate border border-gold/10 rounded-lg p-8 inline-block">
+                <p class="text-white text-xl font-bold mb-2">Andrew Ha</p>
+                <p class="text-gray-400 mb-4">Founder & Experience Designer</p>
+                <a href="mailto:andrew@lumenadventures.org" class="inline-block bg-gold text-midnight px-6 py-3 rounded font-bold uppercase tracking-wider text-sm hover:bg-darkgold transition-colors">
+                    Contact Andrew
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-6 bg-midnight border-t border-gold/10">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between text-sm text-gray-500">
+            <p class="font-display text-gold text-lg font-bold">LUMEN</p>
+            <p>&copy; 2025 Lumen Race Experiences. Sydney, Australia.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Scroll animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                    entry.target.style.opacity = '1';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transition = 'opacity 0.8s ease';
+            observer.observe(section);
+        });
+
+        // Keep hero visible immediately
+        document.querySelector('.hero-bg').style.opacity = '1';
+    </script>
+</body>
+</html>
