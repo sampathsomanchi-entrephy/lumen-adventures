@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join the interest list — Lumen Adventures</title>
+    <meta name="description" content="Register your interest in Lumen Adventures — daytime story adventures across Sydney.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@700&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        void: '#0B1220',
+                        forest: '#132238',
+                        gold: '#D9A441',
+                        darkgold: '#B8892F',
+                        cream: '#F5F1E8',
+                        sand: '#E6DFCD',
+                    },
+                    fontFamily: {
+                        heading: ['Montserrat', 'system-ui', 'sans-serif'],
+                        body: ['Lato', 'system-ui', 'sans-serif'],
+                        accent: ['"Playfair Display"', 'Georgia', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-body font-normal antialiased overflow-x-hidden text-cream/90 min-h-[100dvh] flex flex-col bg-void">
+
+    <nav id="site-nav" class="nav-solid fixed top-0 left-0 w-full z-40 border-b border-gold/10">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 py-4 sm:py-5 flex items-center justify-between gap-4">
+            <a href="index.html" class="group flex items-center gap-3 sm:gap-3.5 shrink-0 min-w-0 transition-opacity duration-300 hover:opacity-90" aria-label="Lumen Adventures home">
+                <svg class="h-10 w-10 sm:h-11 sm:w-11 shrink-0 text-gold drop-shadow-[0_0_20px_rgba(217,164,65,0.22)]" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M28 4L32 18L46 22L32 26L28 40L24 26L10 22L24 18L28 4Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" fill="rgba(217,164,65,0.1)"/>
+                    <circle cx="28" cy="22" r="3" fill="currentColor" opacity="0.92"/>
+                    <path d="M8 48L20 28L28 34L36 22L48 48H8Z" fill="currentColor" opacity="0.32"/>
+                    <path d="M8 48L20 32L28 38L36 26L48 48" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round" fill="none" opacity="0.88"/>
+                </svg>
+                <span class="type-heading text-cream text-xs sm:text-sm leading-none gold-glow-soft">Lumen</span>
+            </a>
+            <a href="index.html" class="font-body text-sm text-cream/60 hover:text-gold transition-colors">← Back to site</a>
+        </div>
+    </nav>
+
+    <main class="flex-1 relative pt-28 pb-16 px-5 sm:px-8">
+        <div class="absolute inset-0 bg-gradient-to-b from-forest/25 via-void to-void pointer-events-none"></div>
+        <div class="max-w-lg mx-auto relative z-10">
+            <header class="text-center mb-10 md:mb-12">
+                <p class="type-heading text-[10px] sm:text-[11px] text-gold/90 mb-3">Interest list</p>
+                <h1 class="type-heading text-cream text-xl sm:text-2xl md:text-3xl mb-4">Join the interest list</h1>
+                <p class="type-accent text-sand/90 text-sm sm:text-base leading-relaxed">
+                    Leave your details and we will be in touch when the first Sydney run opens.
+                </p>
+            </header>
+
+            <div id="form-panel" class="glass rounded-3xl p-8 md:p-10">
+                <form id="interest-form" class="space-y-6">
+                    <div>
+                        <label for="full-name" class="block font-body text-xs uppercase tracking-wider text-cream/55 mb-2">Full name</label>
+                        <input type="text" id="full-name" name="name" required autocomplete="name"
+                            class="w-full rounded-xl bg-void/80 border border-gold/15 px-4 py-3 text-cream font-body text-sm placeholder:text-cream/30 focus:outline-none focus:border-gold/40 focus:ring-1 focus:ring-gold/20">
+                    </div>
+                    <div>
+                        <label for="email" class="block font-body text-xs uppercase tracking-wider text-cream/55 mb-2">Email</label>
+                        <input type="email" id="email" name="email" required autocomplete="email"
+                            class="w-full rounded-xl bg-void/80 border border-gold/15 px-4 py-3 text-cream font-body text-sm placeholder:text-cream/30 focus:outline-none focus:border-gold/40 focus:ring-1 focus:ring-gold/20">
+                    </div>
+                    <div>
+                        <label for="phone" class="block font-body text-xs uppercase tracking-wider text-cream/55 mb-2">Phone <span class="text-cream/35 font-normal normal-case">(optional)</span></label>
+                        <input type="tel" id="phone" name="phone" autocomplete="tel"
+                            class="w-full rounded-xl bg-void/80 border border-gold/15 px-4 py-3 text-cream font-body text-sm placeholder:text-cream/30 focus:outline-none focus:border-gold/40 focus:ring-1 focus:ring-gold/20">
+                    </div>
+                    <div>
+                        <label for="notes" class="block font-body text-xs uppercase tracking-wider text-cream/55 mb-2">Anything we should know? <span class="text-cream/35 font-normal normal-case">(optional)</span></label>
+                        <textarea id="notes" name="notes" rows="3"
+                            class="w-full rounded-xl bg-void/80 border border-gold/15 px-4 py-3 text-cream font-body text-sm placeholder:text-cream/30 focus:outline-none focus:border-gold/40 focus:ring-1 focus:ring-gold/20 resize-y min-h-[5rem]"></textarea>
+                    </div>
+                    <button type="submit" class="w-full font-body font-bold text-xs uppercase tracking-[0.14em] bg-gold text-void py-4 rounded-full hover:brightness-110 transition-all shadow-[0_0_24px_rgba(217,164,65,0.22)]">
+                        Done
+                    </button>
+                </form>
+            </div>
+
+            <div id="thank-you-panel" class="hidden glass rounded-3xl p-10 md:p-12 text-center" role="status" aria-live="polite" tabindex="-1">
+                <p class="font-body text-cream text-lg sm:text-xl leading-relaxed mb-4">
+                    Thank you for registering your interest.
+                </p>
+                <p class="font-body text-cream/60 text-sm leading-relaxed mb-8">
+                    We will be in touch when there is news about the first run.
+                </p>
+                <a href="index.html" class="inline-flex font-body font-bold text-xs uppercase tracking-[0.12em] text-gold border border-gold/35 px-8 py-3 rounded-full hover:bg-gold/10 transition-colors">
+                    Back to home
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        (function () {
+            var form = document.getElementById('interest-form');
+            var formPanel = document.getElementById('form-panel');
+            var thankYou = document.getElementById('thank-you-panel');
+
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                if (!form.checkValidity()) {
+                    form.reportValidity();
+                    return;
+                }
+                formPanel.classList.add('hidden');
+                thankYou.classList.remove('hidden');
+                thankYou.focus();
+            });
+        })();
+    </script>
+</body>
+</html>
