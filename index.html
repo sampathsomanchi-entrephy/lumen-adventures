@@ -3,303 +3,412 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lumen Adventures</title>
+    <title>Lumen Adventures — Sydney</title>
+    <meta name="description" content="Adventures that illuminate the streets of Sydney — outdoor routes, escape-room craft, and story you walk through together.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@700&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        gold: '#D4AF37',
-                        darkgold: '#B8960C',
-                        midnight: '#0a0a1a',
-                        charcoal: '#1a1a2e',
-                        slate: '#16213e',
-                        accent: '#e2c044'
+                        void: '#0B1220',
+                        forest: '#132238',
+                        gold: '#D9A441',
+                        darkgold: '#B8892F',
+                        cream: '#F5F1E8',
+                        sand: '#E6DFCD',
                     },
                     fontFamily: {
-                        display: ['Georgia', 'serif'],
-                        body: ['system-ui', 'sans-serif']
-                    }
+                        heading: ['Montserrat', 'system-ui', 'sans-serif'],
+                        body: ['Lato', 'system-ui', 'sans-serif'],
+                        accent: ['"Playfair Display"', 'Georgia', 'serif'],
+                    },
                 }
             }
         }
     </script>
-    <style>
-        html { scroll-behavior: smooth; }
-        .hero-bg {
-            background: linear-gradient(135deg, #0a0a1a 0%, #1a1a2e 40%, #16213e 100%);
-        }
-        .gold-glow {
-            text-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
-        }
-        .card-hover {
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-        .card-hover:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 20px 40px rgba(212, 175, 55, 0.15);
-        }
-        .fade-in {
-            animation: fadeIn 1s ease-in;
-        }
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        .coming-soon-banner {
-            position: fixed;
-            bottom: 16px;
-            right: 16px;
-            z-index: 50;
-            background: linear-gradient(135deg, #D4AF37, #B8960C);
-            color: #0a0a1a;
-            padding: 8px 20px;
-            font-weight: 700;
-            font-size: 0.75rem;
-            letter-spacing: 1px;
-            transform: rotate(0deg);
-            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
-            border-radius: 4px;
-        }
-        @media (min-width: 640px) {
-            .coming-soon-banner {
-                position: fixed;
-                top: 30px;
-                right: -35px;
-                bottom: auto;
-                transform: rotate(45deg);
-                padding: 8px 50px;
-                font-size: 0.85rem;
-                border-radius: 0;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body class="bg-midnight text-white font-body overflow-x-hidden">
+<body class="font-body font-normal antialiased overflow-x-hidden text-cream/90">
 
-    <!-- Coming Soon Banner -->
-    <div class="coming-soon-banner uppercase tracking-widest">Coming Soon</div>
+    <div class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 launch-pill rounded-full px-5 py-2.5 text-[10px] sm:text-xs font-body font-normal uppercase tracking-[0.14em] text-cream/80 pointer-events-none">
+        First Sydney run — <span class="text-gold">in development</span>
+    </div>
 
-    <!-- Navigation -->
-    <nav class="fixed top-0 left-0 w-full z-40 bg-midnight/90 backdrop-blur-sm border-b border-gold/10">
-        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-            <a href="#" class="text-2xl font-display font-bold text-gold gold-glow tracking-wide">LUMEN</a>
-            <div class="hidden md:flex space-x-8 text-sm uppercase tracking-wider">
-                <a href="#about" class="text-gray-300 hover:text-gold transition-colors">About</a>
-                <a href="#experience" class="text-gray-300 hover:text-gold transition-colors">The Experience</a>
-                <a href="#vision" class="text-gray-300 hover:text-gold transition-colors">Vision</a>
-                <a href="#contact" class="text-gray-300 hover:text-gold transition-colors">Contact</a>
+    <nav id="site-nav" class="nav-transparent fixed top-0 left-0 w-full z-40 border-b border-transparent">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 py-4 sm:py-5 flex items-center justify-between gap-4">
+            <a href="index.html" class="group flex items-center gap-3 sm:gap-3.5 shrink-0 min-w-0 transition-opacity duration-300 hover:opacity-90" aria-label="Lumen Adventures home">
+                <svg class="h-12 w-12 sm:h-14 sm:w-14 shrink-0 text-gold drop-shadow-[0_0_20px_rgba(217,164,65,0.22)]" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M28 4L32 18L46 22L32 26L28 40L24 26L10 22L24 18L28 4Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" fill="rgba(217,164,65,0.1)"/>
+                    <circle cx="28" cy="22" r="3" fill="currentColor" opacity="0.92"/>
+                    <path d="M8 48L20 28L28 34L36 22L48 48H8Z" fill="currentColor" opacity="0.32"/>
+                    <path d="M8 48L20 32L28 38L36 26L48 48" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round" fill="none" opacity="0.88"/>
+                </svg>
+                <span class="type-heading text-cream text-sm sm:text-base md:text-lg leading-none gold-glow-soft">Lumen</span>
+            </a>
+            <div class="hidden lg:flex items-center gap-10 xl:gap-12 text-[11px] font-body font-normal tracking-wide text-cream/55">
+                <a href="#about" class="hover:text-gold transition-colors duration-300">About</a>
+                <a href="#experience" class="hover:text-gold transition-colors duration-300">What we run</a>
+                <a href="#vision" class="hover:text-gold transition-colors duration-300">Our Vision</a>
+                <a href="#contact" class="hover:text-gold transition-colors duration-300">Contact</a>
             </div>
-            <button id="mobile-menu-btn" class="md:hidden text-gold text-2xl">&#9776;</button>
+            <span class="hidden sm:inline-flex items-center font-body font-bold text-[10px] sm:text-[11px] uppercase tracking-[0.14em] bg-gold text-void px-5 sm:px-6 py-2.5 sm:py-3 rounded-full shadow-[0_0_24px_rgba(217,164,65,0.22)] cursor-default select-none" aria-label="Coming soon">
+                Coming soon
+            </span>
+            <button id="mobile-menu-btn" type="button" class="lg:hidden text-cream p-2 -mr-2" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="sr-only">Menu</span>
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </button>
         </div>
-        <!-- Mobile menu -->
-        <div id="mobile-menu" class="hidden md:hidden bg-charcoal border-t border-gold/10 px-6 py-4 space-y-3">
-            <a href="#about" class="block text-gray-300 hover:text-gold transition-colors text-sm uppercase tracking-wider">About</a>
-            <a href="#experience" class="block text-gray-300 hover:text-gold transition-colors text-sm uppercase tracking-wider">The Experience</a>
-            <a href="#vision" class="block text-gray-300 hover:text-gold transition-colors text-sm uppercase tracking-wider">Vision</a>
-            <a href="#contact" class="block text-gray-300 hover:text-gold transition-colors text-sm uppercase tracking-wider">Contact</a>
+        <div id="mobile-menu" class="hidden lg:hidden border-t border-gold/10 glass mx-4 mb-3 rounded-2xl overflow-hidden">
+            <div class="px-6 py-6 flex flex-col gap-3 font-body text-[11px] font-normal tracking-wide text-cream/65">
+                <a href="#about" class="hover:text-gold py-1.5 transition-colors">About</a>
+                <a href="#experience" class="hover:text-gold py-1.5 transition-colors">What we run</a>
+                <a href="#vision" class="hover:text-gold py-1.5 transition-colors">Our Vision</a>
+                <a href="#contact" class="hover:text-gold py-1.5 transition-colors">Contact</a>
+                <span class="mt-2 text-center bg-gold text-void py-3 rounded-full font-bold uppercase tracking-[0.12em] text-xs select-none" aria-label="Coming soon">Coming soon</span>
+            </div>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="hero-bg min-h-screen flex items-center justify-center relative pt-20">
-        <div class="absolute inset-0 opacity-5">
-            <div class="absolute top-20 left-10 w-64 h-64 bg-gold rounded-full blur-3xl"></div>
-            <div class="absolute bottom-20 right-10 w-96 h-96 bg-gold rounded-full blur-3xl"></div>
+    <header id="site-hero" class="relative min-h-[100dvh] flex flex-col justify-center items-center px-5 sm:px-8 pt-24 pb-28 overflow-hidden bg-void">
+        <div class="hero-bg-photo z-0" aria-hidden="true"></div>
+        <div class="absolute inset-0 z-[1] bg-gradient-to-b from-void/92 via-forest/50 to-void pointer-events-none"></div>
+        <div class="gradient-mesh z-[2] opacity-70"></div>
+        <div class="absolute inset-0 hero-shine opacity-60 z-[3] pointer-events-none"></div>
+        <div class="absolute bottom-0 inset-x-0 h-48 bg-gradient-to-t from-void via-void/80 to-transparent z-[4] pointer-events-none"></div>
+
+        <div class="relative z-10 w-full max-w-2xl mx-auto px-4 sm:px-6">
+            <div class="rounded-[1.75rem] sm:rounded-[2rem] bg-cream/92 backdrop-blur-md border border-forest/30 shadow-[0_28px_80px_rgba(11,18,32,0.45)] px-6 sm:px-10 py-10 md:py-14 text-center">
+                <h1 class="type-hero reveal mb-5 md:mb-6 text-void text-2xl sm:text-3xl md:text-4xl lg:text-5xl max-w-xl mx-auto text-balance px-1">
+                    Lumen Adventures
+                </h1>
+                <p class="type-accent reveal stagger-1 text-base sm:text-lg md:text-xl text-forest leading-relaxed max-w-lg mx-auto mb-10 md:mb-12 text-balance">
+                    Adventures that illuminate the streets of Sydney.
+                </p>
+                <div class="reveal stagger-2 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+                    <a href="interest.html" class="font-body font-bold text-[10px] sm:text-[11px] uppercase tracking-[0.14em] bg-gold text-void px-9 py-3.5 sm:py-4 rounded-full hover:brightness-110 transition-all duration-300 shadow-[0_8px_28px_rgba(217,164,65,0.35)]">
+                        Join the interest list
+                    </a>
+                    <a href="#experience" class="font-body font-normal text-[10px] sm:text-[11px] uppercase tracking-[0.12em] text-forest border-2 border-forest bg-transparent px-9 py-3.5 sm:py-4 rounded-full hover:bg-forest hover:text-cream transition-all duration-300">
+                        How a run works
+                    </a>
+                </div>
+            </div>
         </div>
-        <div class="relative z-10 text-center px-6 max-w-4xl mx-auto fade-in">
-            <p class="text-gold uppercase tracking-[0.3em] text-sm mb-6">A New Kind of Adventure</p>
-            <h1 class="text-5xl md:text-7xl font-display font-bold mb-6 leading-tight">
-                <span class="text-white">The City is Your</span><br>
-                <span class="text-gold gold-glow">Puzzle Room</span>
-            </h1>
-            <p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
-                Immersive story-driven adventures that blend the thrill of an Amazing Race with the intrigue of escape room challenges. Coming to Sydney.
+
+        <a href="#experience" class="hero-scroll-next absolute bottom-16 sm:bottom-14 left-1/2 z-[12] flex -translate-x-1/2 flex-col items-center gap-2 text-cream/65 hover:text-gold transition-colors duration-300" aria-label="Scroll to what we run">
+            <span class="font-body text-[10px] uppercase tracking-[0.2em] text-cream/50">Continue</span>
+            <svg class="w-8 h-8 sm:w-9 sm:h-9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9l6 6 6-6"/>
+            </svg>
+        </a>
+    </header>
+
+    <section id="experience" class="relative scroll-mt-24 py-24 md:py-32 px-5 sm:px-8 bg-void">
+        <div class="absolute inset-0 bg-gradient-to-b from-forest/20 via-transparent to-transparent pointer-events-none"></div>
+        <div class="max-w-6xl mx-auto relative">
+            <div class="text-center max-w-2xl mx-auto mb-16 md:mb-24">
+                <p class="type-heading reveal text-[10px] sm:text-[11px] text-gold/90 mb-4">What we run</p>
+                <h2 class="type-heading reveal text-cream text-2xl sm:text-4xl md:text-5xl mb-7">
+                    A day out, with a spine
+                </h2>
+                <p class="reveal font-body font-normal text-base md:text-lg text-cream/58 leading-relaxed">
+                    Think of it as a facilitated outdoor adventure: your crew moves through a planned circuit, opens physical and light-digital challenges at each stop, and pieces together a story written for that route. Groups are small so we can keep quality high and the city respectful.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-5 md:gap-7 mb-5 md:mb-7">
+                <article class="reveal glass rounded-2xl p-7 md:p-9 card-lift">
+                    <svg class="w-9 h-9 mb-5 opacity-90" viewBox="0 0 40 40" aria-hidden="true"><path class="icon-stroke" d="M20 6L8 14v12l12 8 12-8V14L20 6z"/><path class="icon-stroke" d="M20 20v14M20 20L8 14M20 20l12-6"/></svg>
+                    <h3 class="type-heading type-heading-tight text-cream text-[13px] sm:text-sm mb-3 leading-snug">Real streets, chosen with care</h3>
+                    <p class="font-body font-normal text-cream/55 leading-relaxed text-[14px] md:text-[15px]">
+                        Routes are walked in advance: shade, glare, noise, access, and how foot traffic moves at the time of day we run. You are outside the whole time — no locked room, no gimmick checkpoints.
+                    </p>
+                </article>
+                <article class="reveal stagger-1 glass rounded-2xl p-7 md:p-9 card-lift">
+                    <svg class="w-9 h-9 mb-5 opacity-90" viewBox="0 0 40 40" aria-hidden="true"><path class="icon-stroke" d="M12 28h16M12 28l4-16h8l4 16"/><path class="icon-stroke" d="M16 12h8v4a4 4 0 01-8 0v-4z"/></svg>
+                    <h3 class="type-heading type-heading-tight text-cream text-[13px] sm:text-sm mb-3 leading-snug">Puzzles that earn their place</h3>
+                    <p class="font-body font-normal text-cream/55 leading-relaxed text-[14px] md:text-[15px]">
+                        Logic, observation, and light tactile props — each beat exists because the plot needs it, not to pad the clock. Hints exist if a team genuinely stalls.
+                    </p>
+                </article>
+                <article class="reveal stagger-2 glass rounded-2xl p-7 md:p-9 card-lift">
+                    <svg class="w-9 h-9 mb-5 opacity-90" viewBox="0 0 40 40" aria-hidden="true"><rect class="icon-stroke" x="10" y="8" width="20" height="24" rx="2"/><path class="icon-stroke" d="M14 14h12M14 19h8"/><circle cx="20" cy="26" r="2" fill="#D9A441" stroke="none"/></svg>
+                    <h3 class="type-heading type-heading-tight text-cream text-[13px] sm:text-sm mb-3 leading-snug">Phones as tools, not the point</h3>
+                    <p class="font-body font-normal text-cream/55 leading-relaxed text-[14px] md:text-[15px]">
+                        You might get a link, an image, or a short voice note when it serves the story. Most of the work is heads-up: talking, pointing, arguing kindly, laughing.
+                    </p>
+                </article>
+            </div>
+            <div class="grid md:grid-cols-2 gap-5 md:gap-7">
+                <article class="reveal glass rounded-2xl p-7 md:p-9 card-lift">
+                    <svg class="w-9 h-9 mb-5 opacity-90" viewBox="0 0 40 40" aria-hidden="true"><path class="icon-stroke" d="M8 30c4-8 8-12 12-12s8 4 12 12"/><path class="icon-stroke" d="M14 18l4-8 4 6 4-10 6 12"/><circle cx="20" cy="8" r="2" fill="#D9A441" stroke="none"/></svg>
+                    <h3 class="type-heading type-heading-tight text-cream text-[13px] sm:text-sm mb-3 leading-snug">Story you can feel in the air</h3>
+                    <p class="font-body font-normal text-cream/55 leading-relaxed text-[14px] md:text-[15px]">
+                        We write for Sydney — place names, textures, little truths locals recognise. The goal is a coherent arc from first clue to last beat, not a random string of tasks.
+                    </p>
+                </article>
+                <article class="reveal stagger-1 glass rounded-2xl p-7 md:p-9 card-lift">
+                    <svg class="w-9 h-9 mb-5 opacity-90" viewBox="0 0 40 40" aria-hidden="true"><path class="icon-stroke" d="M10 26c4-6 8-9 10-9s6 3 10 9"/><path class="icon-stroke" d="M16 18a4 4 0 108 0 4 4 0 00-8 0zM8 14l6-4M32 14l-6-4"/></svg>
+                    <h3 class="type-heading type-heading-tight text-cream text-[13px] sm:text-sm mb-3 leading-snug">Built for people you already like</h3>
+                    <p class="font-body font-normal text-cream/55 leading-relaxed text-[14px] md:text-[15px]">
+                        Friends, partners, work teams who want something memorable without the awkward forced fun. You set the pace within the window we give you.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <div class="max-w-3xl mx-auto px-8 divider-soft opacity-70"></div>
+
+    <section id="vision" class="py-24 md:py-32 px-5 sm:px-8 bg-void relative overflow-hidden">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[min(88vw,48rem)] h-[min(88vw,48rem)] rounded-full bg-forest/25 blur-[110px] pointer-events-none"></div>
+        <div class="max-w-2xl mx-auto text-center relative">
+            <p class="type-heading reveal text-[10px] sm:text-[11px] text-gold/90 mb-4">Our Vision</p>
+            <h2 class="type-heading reveal text-cream text-2xl sm:text-4xl md:text-5xl mb-10 md:mb-14">
+                Redefining Adventure
+            </h2>
+            <div class="reveal space-y-6 md:space-y-8 text-left md:text-center">
+                <p class="font-body font-normal text-base md:text-lg text-cream/58 leading-relaxed">
+                    Traditional Amazing Races are fun — but they often feel like a series of disconnected tasks. Traditional escape rooms are clever — but you are locked in one room.
+                </p>
+                <p class="font-body font-normal text-base md:text-lg text-cream/58 leading-relaxed">
+                    <span class="text-cream font-medium">Lumen</span> sits at the intersection. We design experiences where the entire city becomes your escape room — where every checkpoint is a plot point and the puzzles serve the story, not the clock.
+                </p>
+                <p class="type-accent text-lg md:text-xl text-sand/95 leading-snug">
+                    We believe the best experiences make you feel something: not just challenged, but moved, surprised, and connected to the people beside you.
+                </p>
+                <p class="font-body font-normal text-base md:text-lg text-cream/58 leading-relaxed">
+                    That is what we are building: cinematic, immersive, story-driven adventures for people who want more than a scavenger hunt.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="city-carousel" class="relative scroll-mt-24 py-20 md:py-28 bg-gradient-to-b from-void via-forest/12 to-void overflow-hidden" aria-labelledby="city-carousel-heading">
+        <div class="absolute inset-0 pointer-events-none opacity-40" aria-hidden="true">
+            <div class="absolute top-0 right-0 w-[min(70vw,28rem)] h-[min(70vw,28rem)] rounded-full bg-gold/5 blur-[100px]"></div>
+        </div>
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 mb-10 md:mb-14 text-center relative">
+            <p class="type-heading reveal text-[10px] sm:text-[11px] text-gold/90 mb-4">Sydney</p>
+            <h2 id="city-carousel-heading" class="type-heading reveal text-cream text-2xl sm:text-3xl md:text-4xl mb-4 md:mb-5">
+                The streets we write for
+            </h2>
+            <p class="reveal font-body font-normal text-cream/55 text-[15px] md:text-base max-w-xl mx-auto leading-relaxed">
+                A few glimpses of the harbour city — the real backdrop for every Lumen route.
             </p>
-            <a href="#contact" class="inline-block bg-gold text-midnight px-8 py-4 rounded font-bold uppercase tracking-wider text-sm hover:bg-darkgold transition-colors shadow-lg shadow-gold/20">
-                Get Involved
+        </div>
+        <div class="relative max-w-[100vw]">
+            <div class="hidden md:flex absolute inset-y-0 left-0 z-10 items-center pl-3 sm:pl-6 pointer-events-none">
+                <button type="button" class="carousel-nav-btn pointer-events-auto" data-carousel-dir="-1" aria-controls="sydney-carousel" aria-label="Show previous Sydney photo">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+                </button>
+            </div>
+            <div class="hidden md:flex absolute inset-y-0 right-0 z-10 items-center pr-3 sm:pr-6 pointer-events-none">
+                <button type="button" class="carousel-nav-btn pointer-events-auto" data-carousel-dir="1" aria-controls="sydney-carousel" aria-label="Show next Sydney photo">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+                </button>
+            </div>
+            <div
+                id="sydney-carousel"
+                class="carousel-track reveal flex gap-5 md:gap-7 overflow-x-auto pb-2 -mx-1 px-5 sm:px-8 md:px-14"
+                tabindex="0"
+                role="region"
+                aria-roledescription="carousel"
+                aria-label="Sydney city photography"
+            >
+                <figure class="carousel-slide shrink-0 w-[min(88vw,42rem)]">
+                    <div class="relative overflow-hidden rounded-2xl border border-gold/15 shadow-[0_20px_60px_rgba(0,0,0,0.45)] aspect-[16/10] bg-forest/40">
+                        <img src="assets/sydney-1.jpg" alt="Sydney Harbour and skyline in daylight" width="1600" height="1000" loading="lazy" decoding="async" class="carousel-slide-img absolute inset-0 h-full w-full object-cover">
+                    </div>
+                </figure>
+                <figure class="carousel-slide shrink-0 w-[min(88vw,42rem)]">
+                    <div class="relative overflow-hidden rounded-2xl border border-gold/15 shadow-[0_20px_60px_rgba(0,0,0,0.45)] aspect-[16/10] bg-forest/40">
+                        <img src="assets/sydney-2.jpg" alt="Sydney waterfront with the Opera House and harbour" width="1600" height="1000" loading="lazy" decoding="async" class="carousel-slide-img absolute inset-0 h-full w-full object-cover">
+                    </div>
+                </figure>
+                <figure class="carousel-slide shrink-0 w-[min(88vw,42rem)]">
+                    <div class="relative overflow-hidden rounded-2xl border border-gold/15 shadow-[0_20px_60px_rgba(0,0,0,0.45)] aspect-[16/10] bg-forest/40">
+                        <img src="assets/sydney-3.jpg" alt="Sydney CBD towers rising above the city" width="1600" height="1000" loading="lazy" decoding="async" class="carousel-slide-img absolute inset-0 h-full w-full object-cover">
+                    </div>
+                </figure>
+                <figure class="carousel-slide shrink-0 w-[min(88vw,42rem)]">
+                    <div class="relative overflow-hidden rounded-2xl border border-gold/15 shadow-[0_20px_60px_rgba(0,0,0,0.45)] aspect-[16/10] bg-forest/40">
+                        <img src="assets/sydney-4.jpg" alt="Wide view across Sydney Harbour toward the city" width="1600" height="1000" loading="lazy" decoding="async" class="carousel-slide-img absolute inset-0 h-full w-full object-cover">
+                    </div>
+                </figure>
+            </div>
+            <p class="sr-only">Swipe or use arrow keys when the carousel is focused to move between photos. On larger screens, use the previous and next buttons.</p>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 md:py-32 px-5 sm:px-8 bg-gradient-to-b from-void via-forest/18 to-void">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-14 md:mb-20">
+                <p class="type-heading reveal text-[10px] sm:text-[11px] text-gold/90 mb-4">About</p>
+                <h2 class="type-heading reveal text-cream text-2xl sm:text-4xl md:text-5xl">
+                    Who is behind this
+                </h2>
+            </div>
+
+            <div class="reveal glass rounded-3xl p-8 md:p-12 lg:p-14">
+                <div class="flex flex-col md:flex-row gap-10 md:gap-12 items-start">
+                    <div class="shrink-0 mx-auto md:mx-0 w-[5.5rem] h-[5.5rem] rounded-2xl border border-gold/20 flex items-center justify-center bg-cream/[0.04]">
+                        <span class="type-heading text-xl text-gold" aria-hidden="true">AH</span>
+                    </div>
+                    <div class="space-y-5 text-cream/60 font-body font-normal leading-relaxed text-[15px] md:text-base">
+                        <div>
+                            <h3 class="type-heading-display text-cream text-lg sm:text-xl">Andrew Ha</h3>
+                            <p class="type-accent text-gold/95 text-sm mt-2">Founder — design, writing, hosting</p>
+                        </div>
+                        <p>
+                            I work in technology consulting during the week — messy stakeholder problems, systems thinking, making complexity legible — but my weekends have always been about people around a table, fully in the joke; a big board-game collection and a few seasons on CSE Revue at UNSW taught me how groups negotiate, bluff, recover from terrible plans, and when to cut a bit that is not working.
+                            <span class="text-cream font-normal">Lumen</span> aims all of that at the open air: tight puzzle craft, a story with a spine, and Sydney as the set. I am building the first public runs myself — no anonymous “experience brand,” just my name on the email if something goes wrong.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="relative py-20 md:py-28 px-5 sm:px-8 overflow-hidden">
+        <div class="absolute inset-0 bg-forest/30"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-void/75 via-transparent to-void/75"></div>
+        <div class="max-w-2xl mx-auto text-center relative">
+            <p class="type-heading reveal text-[10px] sm:text-[11px] text-gold mb-5">Sydney</p>
+            <h2 class="reveal mb-5 text-center">
+                <span class="type-heading block text-cream text-xl md:text-2xl">First run</span>
+                <span class="type-accent block mt-3 text-gold text-lg md:text-xl">CBD &amp; inner suburbs</span>
+            </h2>
+            <p class="reveal font-body font-normal text-cream/58 text-[15px] md:text-base leading-relaxed mb-2">
+                We are still locking dates, ticketing, and exact capacity. If you want to be told when the pilot opens — or you have a venue, brand, or community group that might suit a private version — send a short note.
+            </p>
+            <p class="reveal font-body text-cream/45 text-sm mt-4 mb-8">We read everything; replies are manual, not automated.</p>
+            <a href="interest.html" class="reveal inline-flex font-body font-bold text-[10px] sm:text-[11px] uppercase tracking-[0.14em] bg-gold text-void px-10 py-3.5 sm:py-4 rounded-full hover:brightness-110 transition-all duration-300 shadow-[0_0_28px_rgba(217,164,65,0.25)]">
+                Join the interest list
             </a>
         </div>
     </section>
 
-    <!-- What We Do -->
-    <section id="experience" class="py-24 px-6 bg-charcoal">
-        <div class="max-w-6xl mx-auto">
-            <div class="text-center mb-16">
-                <p class="text-gold uppercase tracking-[0.2em] text-sm mb-3">The Experience</p>
-                <h2 class="text-3xl md:text-5xl font-display font-bold mb-6">Not Your Average Race</h2>
-                <p class="text-gray-400 max-w-2xl mx-auto text-lg">
-                    We take the best of Amazing Races and fuse them with escape room mechanics, narrative storytelling, and digital puzzles to create something entirely new.
-                </p>
-            </div>
-
-            <div class="grid md:grid-cols-3 gap-8">
-                <div class="bg-slate border border-gold/10 rounded-lg p-8 card-hover">
-                    <div class="text-4xl mb-4">🗺️</div>
-                    <h3 class="text-xl font-bold text-gold mb-3">City-Wide Exploration</h3>
-                    <p class="text-gray-400 leading-relaxed">Navigate real streets, landmarks, and hidden corners of Sydney. Every location is a chapter in a larger story waiting to unfold.</p>
-                </div>
-                <div class="bg-slate border border-gold/10 rounded-lg p-8 card-hover">
-                    <div class="text-4xl mb-4">🧩</div>
-                    <h3 class="text-xl font-bold text-gold mb-3">Escape Room Puzzles</h3>
-                    <p class="text-gray-400 leading-relaxed">Decode ciphers, solve logic puzzles, and crack physical mechanisms — all woven into a cinematic narrative that drives you forward.</p>
-                </div>
-                <div class="bg-slate border border-gold/10 rounded-lg p-8 card-hover">
-                    <div class="text-4xl mb-4">📱</div>
-                    <h3 class="text-xl font-bold text-gold mb-3">Digital Meets Physical</h3>
-                    <p class="text-gray-400 leading-relaxed">Blending digital clues, augmented interactions, and real-world artifacts into a seamless experience that feels like stepping into a film.</p>
-                </div>
-            </div>
-
-            <div class="grid md:grid-cols-2 gap-8 mt-8">
-                <div class="bg-slate border border-gold/10 rounded-lg p-8 card-hover">
-                    <div class="text-4xl mb-4">🎭</div>
-                    <h3 class="text-xl font-bold text-gold mb-3">Story-Driven</h3>
-                    <p class="text-gray-400 leading-relaxed">Every race is wrapped in a rich narrative. You're not just solving puzzles — you're uncovering a mystery, following a trail, and becoming part of the story.</p>
-                </div>
-                <div class="bg-slate border border-gold/10 rounded-lg p-8 card-hover">
-                    <div class="text-4xl mb-4">🤝</div>
-                    <h3 class="text-xl font-bold text-gold mb-3">Human Connection</h3>
-                    <p class="text-gray-400 leading-relaxed">Designed for real interaction. No screens between you and your team. Collaborate, debate, laugh, and discover together in the real world.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Vision -->
-    <section id="vision" class="py-24 px-6 bg-midnight">
-        <div class="max-w-4xl mx-auto text-center">
-            <p class="text-gold uppercase tracking-[0.2em] text-sm mb-3">Our Vision</p>
-            <h2 class="text-3xl md:text-5xl font-display font-bold mb-8">Redefining Adventure</h2>
-            <div class="text-gray-400 text-lg leading-relaxed space-y-6 text-left md:text-center">
-                <p>
-                    Traditional Amazing Races are fun — but they often feel like a series of disconnected tasks. Traditional escape rooms are clever — but you're locked in one room.
-                </p>
-                <p>
-                    <span class="text-white font-semibold">Lumen</span> sits at the intersection. We design experiences where the entire city becomes your escape room. Where every checkpoint isn't just a task — it's a plot point. Where the puzzles aren't arbitrary — they serve the story.
-                </p>
-                <p>
-                    We believe the best experiences are the ones that make you <span class="text-gold">feel something</span>. Not just challenged, but genuinely moved. Surprised. Connected to the people beside you.
-                </p>
-                <p>
-                    That's what we're building. Cinematic, immersive, story-driven adventures designed for people who want more than a scavenger hunt.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- About -->
-    <section id="about" class="py-24 px-6 bg-charcoal">
-        <div class="max-w-4xl mx-auto">
-            <div class="text-center mb-12">
-                <p class="text-gold uppercase tracking-[0.2em] text-sm mb-3">About Us</p>
-                <h2 class="text-3xl md:text-5xl font-display font-bold">The Mind Behind Lumen</h2>
-            </div>
-
-            <div class="bg-slate border border-gold/10 rounded-lg p-8 md:p-12">
-                <div class="flex flex-col md:flex-row items-start gap-8">
-                    <div class="flex-shrink-0 w-20 h-20 bg-gold/20 rounded-full flex items-center justify-center text-3xl">
-                        🎲
-                    </div>
-                    <div class="text-gray-300 leading-relaxed space-y-4">
-                        <h3 class="text-2xl font-bold text-white">Andrew Ha</h3>
-                        <p class="text-gold text-sm uppercase tracking-wider">Founder & Experience Designer</p>
-
-                        <p>
-                            By day I work in technology consulting. I solve messy problems, design systems, and generally try to make complicated things feel simple. It's satisfying work, but it's not the thing that lights me up.
-                        </p>
-                        <p>
-                            What lights me up is watching people have a great time together. I have over 100 board games in my collection — not because I'm a hoarder, but because I think there's something genuinely special about sitting around a table with people you like, trying to outsmart each other, making terrible decisions, and losing it laughing when someone's "genius strategy" falls apart on turn two.
-                        </p>
-                        <p>
-                            I also spent a few years doing CSE Revue at UNSW — basically a live comedy show where you write sketches, act, sing, and dance in front of a few hundred people. It's chaotic and exhausting and I loved every second of it. It taught me how to tell a story, how to build tension, and how to land a moment so it actually hits.
-                        </p>
-                        <p>
-                            Lumen is me trying to smash all of that together. The connection you get from board games. The narrative depth of a good escape room. The scale and energy of racing across a city. I want to build experiences that feel like you've stepped into a story — where the puzzles serve the plot and the whole thing builds to something that genuinely surprises you.
-                        </p>
-                        <p>
-                            I'm not interested in designing something that's just "fun." I want people to walk away thinking "what just happened to me" — in the best possible way.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Sydney Coming Soon -->
-    <section class="py-20 px-6 bg-midnight border-t border-b border-gold/10">
-        <div class="max-w-3xl mx-auto text-center">
-            <div class="text-6xl mb-6">🌉</div>
-            <h2 class="text-3xl md:text-4xl font-display font-bold mb-4">Coming to <span class="text-gold">Sydney</span> Very Soon</h2>
-            <p class="text-gray-400 text-lg mb-2">
-                Our first experience is being crafted for Sydney CBD and surrounds. Limited spots. Invitation-first.
-            </p>
-            <p class="text-gray-500 text-sm">Stay tuned for launch details.</p>
-        </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="py-24 px-6 bg-charcoal">
-        <div class="max-w-2xl mx-auto text-center">
-            <p class="text-gold uppercase tracking-[0.2em] text-sm mb-3">Get In Touch</p>
-            <h2 class="text-3xl md:text-5xl font-display font-bold mb-6">Book or Collaborate</h2>
-            <p class="text-gray-400 text-lg mb-10">
-                Whether you want to experience our first Sydney adventure, partner with us, or just say hello — reach out to Andrew directly.
+    <section id="contact" class="py-24 md:py-32 px-5 sm:px-8 bg-void">
+        <div class="max-w-lg mx-auto text-center">
+            <p class="type-heading reveal text-[10px] sm:text-[11px] text-gold/90 mb-4">Contact</p>
+            <h2 class="type-heading reveal text-cream text-2xl sm:text-4xl mb-6">
+                Straight to the person building it
+            </h2>
+            <p class="reveal font-body font-normal text-cream/58 text-[15px] md:text-base leading-relaxed mb-10 md:mb-12">
+                For the <a href="interest.html" class="text-gold hover:underline underline-offset-2">interest list</a>, use the short form on the next page. For collaboration, media, or access questions, email is still the reliable channel — no CRM drip for now.
             </p>
 
-            <div class="bg-slate border border-gold/10 rounded-lg p-8 inline-block">
-                <p class="text-white text-xl font-bold mb-2">Andrew Ha</p>
-                <p class="text-gray-400 mb-4">Founder & Experience Designer</p>
-                <a href="mailto:andrew@lumenadventures.org" class="inline-block bg-gold text-midnight px-6 py-3 rounded font-bold uppercase tracking-wider text-sm hover:bg-darkgold transition-colors">
-                    Contact Andrew
+            <div class="reveal glass rounded-3xl px-8 py-10 md:px-10 md:py-12 text-left w-full">
+                <p class="type-heading-display text-cream text-base">Andrew Ha</p>
+                <p class="type-accent text-gold/90 text-sm mt-2 mb-6">Lumen Adventures</p>
+                <a href="mailto:andrew@lumenadventures.org" class="inline-flex w-full justify-center font-body font-bold text-[10px] sm:text-[11px] uppercase tracking-[0.1em] bg-gold text-void px-6 py-3.5 rounded-full hover:brightness-110 transition-all duration-300 shadow-[0_0_24px_rgba(217,164,65,0.18)]">
+                    andrew@lumenadventures.org
                 </a>
+                <p class="font-body font-normal text-cream/40 text-xs mt-6 leading-relaxed">
+                    Based in Sydney, Australia. ABN and formal ticketing details will be published before paid sales open.
+                </p>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="py-8 px-6 bg-midnight border-t border-gold/10">
-        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between text-sm text-gray-500">
-            <p class="font-display text-gold text-lg font-bold">LUMEN</p>
-            <p>&copy; 2025 Lumen Race Experiences. Sydney, Australia.</p>
+    <footer class="py-10 px-5 sm:px-8 border-t border-gold/10 bg-void">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+            <a href="index.html" class="group flex items-center gap-3 sm:gap-3.5 opacity-88 hover:opacity-100 transition-opacity" aria-label="Lumen Adventures home">
+                <svg class="h-10 w-10 sm:h-12 sm:w-12 shrink-0 text-gold drop-shadow-[0_0_14px_rgba(217,164,65,0.15)]" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M28 4L32 18L46 22L32 26L28 40L24 26L10 22L24 18L28 4Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" fill="rgba(217,164,65,0.1)"/>
+                    <circle cx="28" cy="22" r="3" fill="currentColor" opacity="0.92"/>
+                    <path d="M8 48L20 28L28 34L36 22L48 48H8Z" fill="currentColor" opacity="0.32"/>
+                    <path d="M8 48L20 32L28 38L36 26L48 48" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round" fill="none" opacity="0.88"/>
+                </svg>
+                <span class="type-heading text-cream text-xs sm:text-sm md:text-base leading-none">Lumen</span>
+            </a>
+            <p class="font-body font-normal text-cream/38 text-xs sm:text-sm text-center md:text-right leading-relaxed max-w-md">
+                &copy; 2026 Lumen Race Experiences · Sydney, Australia<br>
+                <span class="text-cream/30">Independent project — not affiliated with any franchise.</span>
+            </p>
         </div>
     </footer>
 
-    <!-- JavaScript -->
     <script>
-        // Mobile menu toggle
-        const menuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        menuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
+        (function () {
+            var nav = document.getElementById('site-nav');
+            var menuBtn = document.getElementById('mobile-menu-btn');
+            var mobileMenu = document.getElementById('mobile-menu');
 
-        // Close mobile menu on link click
-        mobileMenu.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-            });
-        });
-
-        // Scroll animations
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('fade-in');
-                    entry.target.style.opacity = '1';
+            function onScroll() {
+                if (window.scrollY > 28) {
+                    nav.classList.remove('nav-transparent');
+                    nav.classList.add('nav-solid');
+                } else {
+                    nav.classList.add('nav-transparent');
+                    nav.classList.remove('nav-solid');
                 }
+            }
+            window.addEventListener('scroll', onScroll, { passive: true });
+            onScroll();
+
+            menuBtn.addEventListener('click', function () {
+                var open = mobileMenu.classList.toggle('hidden') === false;
+                menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
             });
-        }, { threshold: 0.1 });
+            mobileMenu.querySelectorAll('a').forEach(function (link) {
+                link.addEventListener('click', function () {
+                    mobileMenu.classList.add('hidden');
+                    menuBtn.setAttribute('aria-expanded', 'false');
+                });
+            });
 
-        document.querySelectorAll('section').forEach(section => {
-            section.style.opacity = '0';
-            section.style.transition = 'opacity 0.8s ease';
-            observer.observe(section);
-        });
+            var reduceMotionMq = window.matchMedia('(prefers-reduced-motion: reduce)');
+            if (reduceMotionMq.matches) {
+                document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('is-visible'); });
+            } else {
+                var io = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (entry) {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('is-visible');
+                            io.unobserve(entry.target);
+                        }
+                    });
+                }, { rootMargin: '0px 0px -10% 0px', threshold: 0.06 });
 
-        // Keep hero visible immediately
-        document.querySelector('.hero-bg').style.opacity = '1';
+                document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+                document.querySelectorAll('#site-hero .reveal').forEach(function (el) { el.classList.add('is-visible'); });
+            }
+
+            var carousel = document.getElementById('sydney-carousel');
+            if (carousel) {
+                function carouselStep(dir) {
+                    var slide = carousel.querySelector('.carousel-slide');
+                    if (!slide) return;
+                    var styles = window.getComputedStyle(carousel);
+                    var gapRaw = styles.columnGap || styles.gap || '0';
+                    var gap = parseFloat(gapRaw, 10) || 0;
+                    var delta = slide.offsetWidth + gap;
+                    carousel.scrollBy({ left: dir * delta, behavior: reduceMotionMq.matches ? 'auto' : 'smooth' });
+                }
+                document.querySelectorAll('[data-carousel-dir]').forEach(function (btn) {
+                    btn.addEventListener('click', function () {
+                        var d = parseInt(btn.getAttribute('data-carousel-dir'), 10);
+                        if (d === 1 || d === -1) carouselStep(d);
+                    });
+                });
+                carousel.addEventListener('keydown', function (e) {
+                    if (e.key === 'ArrowLeft') {
+                        e.preventDefault();
+                        carouselStep(-1);
+                    } else if (e.key === 'ArrowRight') {
+                        e.preventDefault();
+                        carouselStep(1);
+                    }
+                });
+            }
+        })();
     </script>
 </body>
 </html>
