@@ -9,10 +9,10 @@ body {
     font-weight: 400;
 }
 
-/* Typography: Montserrat 700 — hero, section titles, nav brand, feature headings */
+/* Typography: Lato 700 — hero, section titles, nav brand, feature headings */
 .type-hero,
 .type-heading {
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'Lato', sans-serif;
     font-weight: 700;
     letter-spacing: 0.18em;
     text-transform: uppercase;
@@ -22,23 +22,23 @@ body {
     line-height: 1.08;
 }
 
-/* Slightly tighter for long card titles (still Montserrat / caps / bold) */
+/* Slightly tighter for long card titles */
 .type-heading-tight {
     letter-spacing: 0.12em;
 }
 
-/* Montserrat bold, title case — names / display lines (not all-caps) */
+/* Lato bold, title case — names / display lines (not all-caps) */
 .type-heading-display {
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'Lato', sans-serif;
     font-weight: 700;
     letter-spacing: 0.06em;
     text-transform: none;
 }
 
-/* Typography: Playfair Display 500 — taglines, subheads, quotes, accents */
+/* Lato 400 — taglines, subheads, quotes, accents */
 .type-accent {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-weight: 500;
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
     letter-spacing: 0.08em;
     font-style: normal;
     text-transform: none;
